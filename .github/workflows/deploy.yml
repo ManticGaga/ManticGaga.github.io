@@ -1,0 +1,50 @@
+name: Deploy the public wiki to GitHub Pages
+
+# Собирает сайт из content/ и выкладывает на Pages.
+# Репозиторий сайта содержит ТОЛЬКО публичный экспорт: сгенерированные
+# страницы, вложения и quartz.config.yaml. Канона wiki/, agent-notes/ и
+# рабочих заметок здесь нет и быть не должно.
+#
+# Артефакт для Pages загружает сам quartz-community/action@v1
+# (input upload-pages-artifact по умолчанию true), поэтому отдельный шаг
+# upload-pages-artifact не нужен.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Build with Quartz
+        uses: quartz-community/action@v1
+        with:
+          directory: content
+          config: quartz.config.yaml
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,39 @@
+# Конфигурация сайта вики «100K TO LEAVE» (Quartz 5).
+# Лежит в репозитории сайта рядом с content/. Собирается GitHub Action
+# quartz-community/action@v1: локальный клон Quartz не нужен.
+#
+# manticgaga.github.io подставляет build-public.ps1: для GitHub Pages это
+# "<владелец>.github.io/<репозиторий>" без протокола и без слешей по краям.
+extends: default
+
+configuration:
+  pageTitle: 100K TO LEAVE
+  pageTitleSuffix: " — вики"
+  baseUrl: manticgaga.github.io
+  locale: ru-RU
+  # Никакой аналитики: публичный выпуск не ставит счётчики и не тянет чужие скрипты.
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - _templates
+    - .obsidian
+
+plugins:
+  # CNAME нужен только для своего домена; без него сборка падает с ошибкой.
+  - source: "@quartz-community/cname"
+    enabled: false
+  # Панель свойств показывает поля шапки; в публичном выпуске их не показываем.
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  # Тегов в выпуске нет, а tag-page всё равно печатает пустую «Индекс тегов».
+  # Пустая страница в навигации хуже, чем её отсутствие.
+  - source: "@quartz-community/tag-page"
+    enabled: false
+  - source: "@quartz-community/tag-list"
+    enabled: false
+  # Единственный английский текст, оставшийся на страницах: крошка "Home".
+  - source: "@quartz-community/breadcrumbs"
+    options:
+      rootName: Вики
+      showCurrentPage: false
