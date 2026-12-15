@@ -32,8 +32,27 @@ plugins:
     enabled: false
   - source: "@quartz-community/tag-list"
     enabled: false
+  # Индексы разделов написаны руками (index.md в каждой папке) и сами
+  # перечисляют свои страницы. Плагин индексов папок дописывал под ними
+  # машинный список тех же ссылок («в этой папке 4 элемента»), поэтому он
+  # выключен: дублирующая навигация на каждой странице раздела хуже, чем её
+  # отсутствие. Виртуальные страницы-заглушки он тоже даёт только выключенным.
+  - source: "@quartz-community/folder-page"
+    enabled: false
   # Единственный английский текст, оставшийся на страницах: крошка "Home".
   - source: "@quartz-community/breadcrumbs"
     options:
       rootName: Вики
       showCurrentPage: false
+  # Подвал по умолчанию ведёт на GitHub и Discord самого Quartz — читателю
+  # вики проекта там делать нечего, а `links: {}` не помогает: слияние с
+  # defaultOptions аддитивное, пустой объект ничего не удаляет. `null` в
+  # deepMerge удаляет ключ (quartz/cfg/config-extends.ts), поэтому ссылки
+  # снимаются поимённо, а вместо них остаётся одна рабочая — на репозиторий
+  # сайта, где лежит собранный выпуск.
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: null
+        Discord Community: null
+        "Исходники сайта": "https://github.com/ManticGaga/ManticGaga.github.io"

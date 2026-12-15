@@ -37,6 +37,10 @@ jobs:
         with:
           directory: content
           config: quartz.config.yaml
+          # Прибито к версии локального клона: с `latest` сборка на Pages
+          # молча уезжает на новый Quartz, и CSS перестаёт совпадать с тем,
+          # что проверено скриншотами локально. Обновлять вместе с клоном.
+          quartz-version: 5.5.0
 
   deploy:
     needs: build
