@@ -11,7 +11,7 @@ description: "Зомби (Zombie) — хозяин кастомной карты
 
 **Связи:** [[stations/unique/forest|Forest]], [[owners/forest-door|ForestDoor]], [[items/index|Items]], `ServerStorage/Dev/Docs/ENEMIES`
 
-## ФАКТ
+## Что известно
 
 - Спавн группами вокруг игрока, погоня 18 ст/с (Изнанка 20) (`ServerStorage/Dev/Docs/ENEMIES:28-29`).
 - Урон 25, дистанция атаки 3.5 ст, атака каждые 1.1 с; корпус = 3 попадания (`BodyHits`) (`ENEMIES:30`).
@@ -19,7 +19,7 @@ description: "Зомби (Zombie) — хозяин кастомной карты
 - Светящиеся глаза, звуки шагов и рычания; контроль — пистолет (3 в корпус), бег, двери (`Door` — счётчик 15 с) (`ENEMIES:32-33`).
 - Forest — кастомная карта `SS/Stations/Custom/Forest`, сборка через `Dev/ForestKit`; активна в заезде (`Docs/MAPS:25,33-35`).
 
-## UNCONFIRMED
+## Что не проверено
 
 - Полный код `ServerScriptService/Monsters/Zombie` не разбирался; числа взяты из Docs/ENEMIES.
 

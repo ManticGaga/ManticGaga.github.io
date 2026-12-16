@@ -46,7 +46,7 @@ description: "Каталог модулей ServerScriptService/Services: 22 Mod
 | `ServerScriptService/Services/TeleportHandler` | Надёжный телепорт пати: один `TeleportAsync`, повтор с тем же access code, watchdog (`TeleportHandler:1-5`) | [[architecture/runtime-flow\|RuntimeFlow]] | active (требуется LobbyService) |
 | `ServerScriptService/Services/StationBuilder` | `Base` + вариант в сокеты, палитра/свет, аномалии (`StationBuilder:1-8`) | [[systems/station-builder\|StationBuilder]] | active (требуется TrainTransit/StationStateMachine) |
 
-## UNCONFIRMED / границы
+## Что не проверено и границы
 
 - Причины отсутствия `TeleportHandler` и `StationBuilder` в `Main.ORDER` не разбирались; они помечены active по прямым `require` в других сервисах, а не по бутстрапу.
 - Числа таймингов/лимитов здесь не перечислены — брать из `ReplicatedStorage/Shared/BalanceConfig` и исходников строк.

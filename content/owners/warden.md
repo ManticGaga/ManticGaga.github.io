@@ -11,7 +11,7 @@ description: "Обходчик (Warden) — слепой хозяин вариа
 
 **Связи:** [[stations/modular/postoffice|PostOffice]], [[items/index|Items]], `ServerStorage/Dev/Docs/ENEMIES`, `ServerScriptService/Monsters/Warden`
 
-## ФАКТ
+## Что известно
 
 - Слепой, идёт на звук; патруль 15 ст/с, погоня 30 ст/с (в Изнанке 34) (`ServerStorage/Dev/Docs/ENEMIES:15-16`).
 - HearRadius в студах: бег 45, бутылка 40, дверь 30, ящик 25, уточка 30, мышь 35, будильник 90, шаг 10, присед 0; Изнанка — слух ×1.25 (`ENEMIES:17-18`).
@@ -19,6 +19,6 @@ description: "Обходчик (Warden) — слепой хозяин вариа
 - Контр: присед/тишина, бутылка-приманка, миска, ракетница уводит на 15 с (`ENEMIES:20`).
 - Вариант PostOffice ОТКЛЮЧЁН в текущем забеге (`ServerStorage/Dev/Docs/MAPS:19`); страница хозяина описывает готовый, но неактивный контент.
 
-## UNCONFIRMED
+## Что не проверено
 
 - Поведение `Warden` в активном заезде не проверялось: вариант выключен.

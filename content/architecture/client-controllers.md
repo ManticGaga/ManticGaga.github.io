@@ -54,7 +54,7 @@ description: "Каталог 33 ModuleScript в StarterPlayer/StarterPlayerScrip
 | `StarterPlayer/StarterPlayerScripts/Controllers/Knock` | Экран нокаута по `Status=Downed` и `DownedUntil` (`Knock:2-3`) | [[systems/economy\|EconomyBankProgression]] | active |
 | `StarterPlayer/StarterPlayerScripts/Controllers/Intro` | Кадры интро, пропуск → remote `IntroDone`; только в лобби (`Intro:2-4`) | [[systems/economy\|EconomyBankProgression]] | active |
 
-## UNCONFIRMED / границы
+## Что не проверено и границы
 
 - `disabled`/`unknown` среди контроллеров не найдены: все 33 имени в `ClientMain.ORDER`. Это не означает, что каждый сценарий запускался в плейтесте; поведение проверялось только чтением Source.
 - Числа анимаций/FOV/задержек не перечислены — источник `BalanceConfig` и строки модулей.

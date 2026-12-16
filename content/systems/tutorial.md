@@ -11,7 +11,7 @@ description: "Обучение — обучающая стоянка перед 
 
 **Связи:** [[stations/unique/tutorial2|Tutorial2]], [[systems/contracts|Contracts]], [[items/index|Items]], `ServerScriptService/Services/TutorialService`
 
-## ФАКТ
+## Что известно
 
 - У обучающей стоянки нет таймера и смерти снаружи: логика в `TutorialService`, не в `StationStateMachine` (`ServerScriptService/Services/TutorialService:1-3`).
 - Tutorial1 (архивный): прибытие → стойка с фотоаппаратом по промпту `TutorialStand` → заказ «Сфотографируй красный манекен» → снимок → деньги → стеклянная дверь открывается по `DoorShare` живых → тёмный коридор → эскалатор → поезд (`TutorialService:4-9`).
@@ -20,6 +20,6 @@ description: "Обучение — обучающая стоянка перед 
 - Tutorial2 активен; в Studio в режиме Run едет вместо станций при `Tutorial.StudioTry`; модель лежит в `Stations/Tutorial/Tutorial2` (`TutorialService:11`; `Docs/MAPS:28-30`).
 - Заказы обучения: `TutorialMannequin` 10 000, `TutBoard` 6 000, `TutPlatform` 6 000 (`Docs/QUESTS:68-69`).
 
-## UNCONFIRMED
+## Что не проверено
 
 - Детальный сценарий `Services/TutorialService/Tutorial2` не читался; при расхождении источник — модуль.

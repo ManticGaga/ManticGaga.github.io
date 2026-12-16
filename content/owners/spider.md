@@ -11,7 +11,7 @@ description: "Паук (Spider) — хозяин кастомной карты S
 
 **Связи:** [[stations/unique/spider|Spider]], [[items/index|Items]], `ServerStorage/Dev/Docs/ENEMIES`, `ServerScriptService/Monsters/Spider`
 
-## ФАКТ
+## Что известно
 
 - Видит в радиусе 15 ст (Изнанка 17); Hear: будильник Strong, уточка/мышь/химсвет Weak (`ENEMIES:37`).
 - Скорости: по земле 10, в погоне 18, спуск 24, рывок `Dash` 18 (`ENEMIES:38`).
@@ -20,6 +20,6 @@ description: "Паук (Spider) — хозяин кастомной карты S
 - Контр: ножницы, огонь, вспышка, рычаг `SpiderSwitch` открывает поезд (`ENEMIES:41`).
 - Spider — кастомная карта `SS/Stations/Custom/Spider` через `Dev/SpiderKit`, активна в заезде (`Docs/MAPS:26,33-35`).
 
-## UNCONFIRMED
+## Что не проверено
 
 - Внутренняя реализация `ServerScriptService/Monsters/Spider` не читалась; таблица ENEMIES — единственный источник чисел.

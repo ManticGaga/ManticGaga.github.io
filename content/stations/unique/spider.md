@@ -11,7 +11,7 @@ description: "Spider — активная кастомная карта ServerSt
 
 **Связи:** [[owners/spider|Spider]], [[stations/base|Base]], [[items/index|Items]], `ServerStorage/Dev/Docs/MAPS`
 
-## ФАКТ
+## Что известно
 
 - Кастомная карта Spider («Паутина»), хозяин Паук, сборка `Dev/SpiderKit` (`ServerStorage/Dev/Docs/MAPS:22-26`).
 - Активный заезд: после Factory идёт голосование, затем Spider (`MAPS:32-35`).
@@ -19,6 +19,6 @@ description: "Spider — активная кастомная карта ServerSt
 - Контр хозяина: ножницы, огонь, вспышка, рычаг `SpiderSwitch`, открывающий поезд (`ServerStorage/Dev/Docs/ENEMIES:35-41`).
 - Профиль Spider есть в `StationAmbience.Profiles` (`MAPS:45-47`).
 
-## UNCONFIRMED
+## Что не проверено
 
 - Полная планировка карты не описана; источник — модель `Stations/Custom/Spider`.

@@ -11,14 +11,14 @@ description: "ServerStorage/Stations/Base — одна проработанна�
 
 **Связи:** [[stations/modular/factory|Factory]], [[stations/modular/tunnels|Tunnels]], [[systems/station-builder|StationBuilder]], `ServerStorage/Dev/Docs/MAPS`
 
-## ФАКТ
+## Что известно
 
 - Островная платформа, вестибюль с турникетами, задний зал, лестница к закрытому выходу; без этажей (`ServerStorage/Dev/Docs/MAPS:7-9`).
 - Пять сокетов под варианты: `TunnelA`, `TunnelB`, `Exit`, `ServiceDoor`, `Passage`; по умолчанию стоят заглушки (`MAPS:9-10`).
 - Теги базы: `Zone`, `CrateSpot` (14), `Locker` (2), `Pickup`, `ActionPoint`, `PhotoTarget`, `Waypoint` (6), `OwnerSpawn`, `Turnstile`, `StationLight` (6), `StationSign` (`MAPS:11-12`).
 - Вариант подставляет модули в сокеты; `Extras` лежат в координатах Base (`MAPS:12`; `ServerScriptService/Services/StationBuilder:2-7`).
 
-## UNCONFIRMED
+## Что не проверено
 
 - Точные геометрические размеры Base здесь не приведены; источник — сама модель `ServerStorage/Stations/Base`.
 

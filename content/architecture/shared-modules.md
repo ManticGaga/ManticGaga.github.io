@@ -27,7 +27,7 @@ description: "Каталог шести ModuleScript в ReplicatedStorage/Shared
 | `ReplicatedStorage/Shared/PlaceMode` | `get` → `"Run"` для закрытого сервера, иначе `"Lobby"`; в Studio — `BalanceConfig.Debug.StudioMode` (`PlaceMode:1-16`) | [[architecture/runtime-flow\|RuntimeFlow]] | active |
 | `ReplicatedStorage/Shared/Surfaces` | Поверхность под ногами для шагов и слуха Обходчика; атрибут `Surface` сильнее материала (`Surfaces:1-3,12-20`) | [[architecture/client-controllers\|ClientControllers]], [[owners/warden\|Warden]] | active |
 
-## UNCONFIRMED / границы
+## Что не проверено и границы
 
 - Точные значения всех ключей `BalanceConfig` здесь не дублируются: источник — сам модуль и Docs-страницы сущностей.
 - `Types` помечен unknown: найдено только упоминание в проектной документации, а не `require` в прочитанных сервисах/контроллерах; возможны непрочитанные потребители — не подтверждено.

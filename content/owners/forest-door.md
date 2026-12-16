@@ -11,7 +11,7 @@ description: "ForestDoor — не хозяин, а поддерживающая 
 
 **Связи:** [[owners/zombie|Zombie]], [[stations/unique/forest|Forest]], `ServerScriptService/Monsters/ForestDoor`
 
-## ФАКТ
+## Что известно
 
 - Модель `ForestDoor` из `Dev/ForestKit`, пульт с кнопкой перед турникетами; нажатие живым игроком даёт всем объявление и отсчёт `Zombie.Door.Countdown` на табло (`ServerScriptService/Monsters/ForestDoor:2-4`).
 - Лампы мигают, створки медленно съезжаются за `CloseTime`; только после закрытия `Closed = true`, и зомби снаружи больше не пройти (`ForestDoor:4-5`).
@@ -19,6 +19,6 @@ description: "ForestDoor — не хозяин, а поддерживающая 
 - Поезд отправления заперт и горит тускло-оранжевым (`TrainTransit:SetWagonLocked`) до закрытия; после — двери поезда открываются, свет синий (`ForestDoor:7-8`).
 - `ForestEntryDoor` на станции прибытия изначально закрыта; кнопка открывает её по той же механике, чтобы игрок заранее увидеть правило (`ForestDoor:9-10`).
 
-## UNCONFIRMED
+## Что не проверено
 
 - Числа `Countdown`/`CloseTime` не выписаны: брать из `BalanceConfig.Zombie.Door` (`ForestDoor:22`).
