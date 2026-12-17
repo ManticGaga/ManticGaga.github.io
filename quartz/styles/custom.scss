@@ -85,6 +85,22 @@ article code {
   overflow-wrap: anywhere;
 }
 
+// --- Страница «Метапрогрессия и гринд» -----------------------------------
+// В её таблицах первая колонка — не имя модуля, а длинная фраза
+// («Магазин в заезде каждые 5 этапов: безопасная зона…»). Общий nowrap
+// растягивает таблицу «Варианты прогрессии» до 1216 px в контейнере 750 px,
+// поэтому на этой странице первая колонка переносится, а длинные прозаические
+// ячейки могут рваться по словам на узком экране.
+body[data-slug="systems/meta-progression"] .table-container > table th:first-child,
+body[data-slug="systems/meta-progression"] .table-container > table td:first-child {
+  white-space: normal;
+}
+
+body[data-slug="systems/meta-progression"] .table-container > table th,
+body[data-slug="systems/meta-progression"] .table-container > table td {
+  overflow-wrap: anywhere;
+}
+
 // --- Узкий экран ---------------------------------------------------------
 // В теме Quartz у каждой ячейки min-width: 75px, а первая колонка у меня
 // nowrap: таблица из четырёх колонок требует минимум 300+ px и на телефоне
